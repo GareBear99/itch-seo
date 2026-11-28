@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (131 items).
+Index of every public GareBearProductionz listing on itch.io (132 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -29,7 +29,7 @@ Profile: https://garebearproductionz.itch.io/
 - 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1: 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1
   Page: https://garebear99.github.io/itch-seo/items/10-svg-programmable-live-backdrop-pipelines.html
   itch.io: https://garebearproductionz.itch.io/10-svg-programmable-live-backdrop-pipelines
-  Price: $2.50 CAD
+  Price: $3.75 CAD
 
 - 256 pixel runes, glyphs & symbols that write themselves: Arcanum II - Part 2: 256 VFX Runes/Symbols
   Page: https://garebear99.github.io/itch-seo/items/256-pixel-runes-glyphs-symbols-that-write-themselves.html
@@ -186,10 +186,15 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/cosmic-disruption-free-fast-paced-game-music-pack
   Price: Free
 
+- Crimson Gothic Bundle: Four crimson gothic packs in one: 2 parallax backdrops, brick-road floors, and 24 undead with full animations.
+  Page: https://garebear99.github.io/itch-seo/items/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art.html
+  itch.io: https://garebearproductionz.itch.io/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art
+  Price: $5.24 CAD
+
 - Dark City - Rainy Industrial Night City Backdrop: Rainy industrial night-city backdrop: 3 fences, wet streets, rain, embers. 282 files.
   Page: https://garebear99.github.io/itch-seo/items/dark-city-rainy-industrial-night-city-backdrop.html
   itch.io: https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop
-  Price: $6.37 CAD
+  Price: $4.25 CAD
 
 - Dark Fantasy Dungeon Builder - Free Four-Realm Tileset: Build dungeons across 4 realms: 1,056 modular tiles, 80 objects, 40 premade rooms, 12 demo maps, Tiled files, painter.
   Page: https://garebear99.github.io/itch-seo/items/dark-fantasy-dungeon-builder-free-four-realm-tileset.html
@@ -494,7 +499,7 @@ Profile: https://garebearproductionz.itch.io/
 - Reward Pocket Generator Formula: Type a symbol, pick a glow colour, export a PNG - glowing runes for loot drops, spell sockets, terminals, RPG inventory.
   Page: https://garebear99.github.io/itch-seo/items/reward-pocket-generator-formula.html
   itch.io: https://garebearproductionz.itch.io/reward-pocket-generator-formula
-  Price: $0.75 CAD
+  Price: $0.50 CAD
 
 - Rift Edge - Laser Sword & Glow Slash Pack: Ten beam swords, twenty-four cuts with burning vanta rims - each sword as still, strip, 12-frame ignition, generator.
   Page: https://garebear99.github.io/itch-seo/items/rift-edge-laser-sword-glow-slash-pack.html
