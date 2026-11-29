@@ -194,7 +194,7 @@ Profile: https://garebearproductionz.itch.io/
 - Dark City - Rainy Industrial Night City Backdrop: Rainy industrial night-city backdrop: 3 fences, wet streets, rain, embers. 282 files.
   Page: https://garebear99.github.io/itch-seo/items/dark-city-rainy-industrial-night-city-backdrop.html
   itch.io: https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop
-  Price: $4.25 CAD
+  Price: $6.37 CAD
 
 - Dark Fantasy Dungeon Builder - Free Four-Realm Tileset: Build dungeons across 4 realms: 1,056 modular tiles, 80 objects, 40 premade rooms, 12 demo maps, Tiled files, painter.
   Page: https://garebear99.github.io/itch-seo/items/dark-fantasy-dungeon-builder-free-four-realm-tileset.html
