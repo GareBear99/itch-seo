@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (132 items).
+Index of every public GareBearProductionz listing on itch.io (133 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -630,6 +630,11 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/thor-mjolnir-svg-physics-engine.html
   itch.io: https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine
   Price: $1.50 CAD
+
+- TideWreck Harbor + Blossom Shrine: Two side-view beat-'em-up pixel maps - a shipwreck harbour at dusk and a shrine garden in cherry-blossom season.
+  Page: https://garebear99.github.io/itch-seo/items/tidewreck-harbor-blossom-shrine.html
+  itch.io: https://garebearproductionz.itch.io/tidewreck-harbor-blossom-shrine
+  Price: $12.50 CAD
 
 - Transparent D20 Dice Color 3D OBJ Pack: A 3D transparent D20 with glowing numbers, glass shading, hue-shifted colours, spin, roll, recolour, OBJ, PNG export.
   Page: https://garebear99.github.io/itch-seo/items/d20-dice-color-3d-obj-pack.html
