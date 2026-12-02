@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (133 items).
+Index of every public GareBearProductionz listing on itch.io (134 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -255,6 +255,11 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/flags-banners-collection-vol-1.html
   itch.io: https://garebearproductionz.itch.io/flags-banners-collection-vol-1
   Price: $1.66 CAD
+
+- Floating Platform — Cyberpunk Hover Deck: Cyberpunk floating platform with looping hover-bob, neon rim and a 100 kg crate. Free GLBs for Blender & Godot.
+  Page: https://garebear99.github.io/itch-seo/items/floating-platform-cyberpunk-hover-deck.html
+  itch.io: https://garebearproductionz.itch.io/floating-platform-cyberpunk-hover-deck
+  Price: Free
 
 - FREE Haunter Sprites: A free modular haunter boss, enemy pack - isolated head, expressions, hands, limbs float, rotate, lag for uncanny ghost
   Page: https://garebear99.github.io/itch-seo/items/free-haunter-sprites.html
