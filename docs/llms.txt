@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (134 items).
+Index of every public GareBearProductionz listing on itch.io (136 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -254,7 +254,17 @@ Profile: https://garebearproductionz.itch.io/
 - Flags & Banners Collection — Vol 1: 30 waving pixel-art flags: hanging banners, pole flags, pennants. Winter, gothic, hell, meadow and desert themes.
   Page: https://garebear99.github.io/itch-seo/items/flags-banners-collection-vol-1.html
   itch.io: https://garebearproductionz.itch.io/flags-banners-collection-vol-1
-  Price: $1.66 CAD
+  Price: $1.33 CAD
+
+- Flags and Banners Collection — Vol. 2: Banner Themes: 26 animated banner themes — hanging banners, pole flags and pennants matched to the TizWildin packs.
+  Page: https://garebear99.github.io/itch-seo/items/flags-and-banners-collection-vol-2-banner-themes.html
+  itch.io: https://garebearproductionz.itch.io/flags-and-banners-collection-vol-2-banner-themes
+  Price: $2.40 CAD
+
+- Flags and Banners Collection — Vol. 3: 197 Country Flags: 197 animated country flags + 197 flat mocks — every nation on a gold-topped pole.
+  Page: https://garebear99.github.io/itch-seo/items/flags-and-banners-collection-vol-3-country-flags.html
+  itch.io: https://garebearproductionz.itch.io/flags-and-banners-collection-vol-3-country-flags
+  Price: $4.00 CAD
 
 - Floating Platform — Cyberpunk Hover Deck: Cyberpunk floating platform with looping hover-bob, neon rim and a 100 kg crate. Free GLBs for Blender & Godot.
   Page: https://garebear99.github.io/itch-seo/items/floating-platform-cyberpunk-hover-deck.html
