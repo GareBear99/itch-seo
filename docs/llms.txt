@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (137 items).
+Index of every public GareBearProductionz listing on itch.io (138 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -299,7 +299,7 @@ Profile: https://garebearproductionz.itch.io/
 - GENERATOR: RIFT ASCENT — Infinite Heat: Play Infinite Heat free in your browser. Unlock the full game - Prestige Cycle, daily challenges, no ads - for . Action Play in browser
   Page: https://garebear99.github.io/itch-seo/items/generator-rift-ascent-infinite-heat.html
   itch.io: https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat
-  Price: $1.99 CAD
+  Price: Free
 
 - Gossamer — 289 Pixel Cobwebs, Corner Webs & Screen Overlays: 289 pixel cobwebs, 5 thread colours, corner webs, membrane webs, orbs, strands, 9 full-screen overlays, Python included
   Page: https://garebear99.github.io/itch-seo/items/gossamer-pixel-cobwebs-corner-webs-screen-overlays.html
@@ -379,6 +379,11 @@ Profile: https://garebearproductionz.itch.io/
 - Japanese Dojo Tileset (FREE): A top-down 16x16 dojo tileset, 4 colours: tatami, shoji walls, doors, torii, sword rack, armour stand, walking student.
   Page: https://garebear99.github.io/itch-seo/items/japanese-dojo-tileset-free.html
   itch.io: https://garebearproductionz.itch.io/japanese-dojo-tileset-free
+  Price: Free
+
+- Jungle Eye Temple — Aurora Fire Synth Engine: Play in browser
+  Page: https://garebear99.github.io/itch-seo/items/jungle-eye-temple-aurora-fire-synth-engine.html
+  itch.io: https://garebearproductionz.itch.io/jungle-eye-temple-aurora-fire-synth-engine
   Price: Free
 
 - Live Pentagram Formula 2D-2.5D: 2D Projected 3D Ultra Low Weight
