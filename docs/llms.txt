@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (139 items).
+Index of every public GareBearProductionz listing on itch.io (148 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -15,6 +15,11 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/1200-animated-pixel-sigils-magic-circles-runes-loading-spinners.html
   itch.io: https://garebearproductionz.itch.io/1200-animated-pixel-sigils-magic-circles-runes-loading-spinners
   Price: $2.88 CAD
+
+- 1,488 Dark Fantasy Borders & Backgrounds: 1,488 PNG borders & backgrounds for dark fantasy games and UI
+  Page: https://garebear99.github.io/itch-seo/items/dark-fantasy-borders-backgrounds.html
+  itch.io: https://garebearproductionz.itch.io/dark-fantasy-borders-backgrounds
+  Price: $0.75 CAD
 
 - 12 Sigil Color Dynamic Icon SVG Export Pack & Hover FX Engine: 12 Sigil Color Dynamic Icon SVG Export Pack & Hover FX Engine
   Page: https://garebear99.github.io/itch-seo/items/color-dynamic-sigils-svg-export-pack.html
@@ -150,6 +155,36 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/boss-backgrounds-free-pack.html
   itch.io: https://garebearproductionz.itch.io/boss-backgrounds-free-pack
   Price: Free
+
+- Brick Floors Vol 4: Brick floors in six colors — parquet and paver patterns for rooms, levels, and scenery
+  Page: https://garebear99.github.io/itch-seo/items/brick-floors-vol-4.html
+  itch.io: https://garebearproductionz.itch.io/brick-floors-vol-4
+  Price: $1.49 CAD
+
+- Brick Room Vol 5: Brick room walls, floors, and animated doors for rooms, levels, and scenery
+  Page: https://garebear99.github.io/itch-seo/items/brick-room-vol-5.html
+  itch.io: https://garebearproductionz.itch.io/brick-room-vol-5
+  Price: $2.49 CAD
+
+- Brick Wall Border - Free Pixel Art Wall and Border: Free brick wall tile and ornate border from The Machine. One palette.
+  Page: https://garebear99.github.io/itch-seo/items/brick-wall-border.html
+  itch.io: https://garebearproductionz.itch.io/brick-wall-border
+  Price: Free
+
+- Brick Wall Pack Vol 1: 12 brick wall variants with 24 tiles, 12 backgrounds, and border assets.
+  Page: https://garebear99.github.io/itch-seo/items/brick-wall-pack-vol-1.html
+  itch.io: https://garebearproductionz.itch.io/brick-wall-pack-vol-1
+  Price: $1.49 CAD
+
+- Brick Wall Pack Vol 2: Basketweave and Flemish brick walls in 6 colors — 24 tiles, 12 backgrounds, and border assets.
+  Page: https://garebear99.github.io/itch-seo/items/brick-wall-pack-vol-2.html
+  itch.io: https://garebearproductionz.itch.io/brick-wall-pack-vol-2
+  Price: $1.49 CAD
+
+- Brick Wall Pack Vol 3: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery.
+  Page: https://garebear99.github.io/itch-seo/items/brick-wall-pack-vol-3.html
+  itch.io: https://garebearproductionz.itch.io/brick-wall-pack-vol-3
+  Price: $1.99 CAD
 
 - Cash Cloud Sprite Pack (FREE): A clean vector currency pack for game UI: symbol, sigil, pulse, rain, loader spinner, animated loops. SVG and PNG.
   Page: https://garebear99.github.io/itch-seo/items/cash-cloud.html
@@ -536,6 +571,11 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack
   Price: $0.80 CAD
 
+- Rift Forever: A seeded generative-music engine — endless dark electronic riffs, yours to keep. Rhythm Play in browser
+  Page: https://garebear99.github.io/itch-seo/items/rift-forever.html
+  itch.io: https://garebearproductionz.itch.io/rift-forever
+  Price: $1.50 CAD
+
 - Riftedge - 1001 Slash FX Pack: The full Riftedge set: 1,001 slash VFX animations for combat, dashes, finishers - free Slash FX 101 is just a tenth.
   Page: https://garebear99.github.io/itch-seo/items/riftedge-1001-slash-fx.html
   itch.io: https://garebearproductionz.itch.io/riftedge-1001-slash-fx
@@ -645,6 +685,11 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/the-kings-gambit-gothic-arena-kit-v100.html
   itch.io: https://garebearproductionz.itch.io/the-kings-gambit-gothic-arena-kit-v100
   Price: $2.25 CAD
+
+- The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle): An animated brass boss machine-face with a full fight kit, plus 24 clockwork minions. One palette.
+  Page: https://garebear99.github.io/itch-seo/items/the-machine-steampunk-boss-clockwork-minions.html
+  itch.io: https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions
+  Price: $3.99 CAD
 
 - The Ultimate Everything Laser Pack & Dynamic Generator Engine (49 Sprite Sheets): 2D Dynamic laser generator engine
   Page: https://garebear99.github.io/itch-seo/items/the-ultimate-everything-laser-pack.html
