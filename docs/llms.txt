@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (148 items).
+Index of every public GareBearProductionz listing on itch.io (149 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -255,6 +255,11 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/elemental-wisp-sprite-pack.html
   itch.io: https://garebearproductionz.itch.io/elemental-wisp-sprite-pack
   Price: $2.16 CAD
+
+- Ember Forge + Mirewood Swamp + Sunken Library — 3 Animated Pixel Scene Packs: Three animated 480×270 parallax pixel-art scene packs with floors, fences, FX and props.
+  Page: https://garebear99.github.io/itch-seo/items/ember-forge-mirewood-swamp-sunken-library.html
+  itch.io: https://garebearproductionz.itch.io/ember-forge-mirewood-swamp-sunken-library
+  Price: $2.50 CAD
 
 - ENCHANTED SPRITE VFX ENGINE: Drop a sprite in, make it shiny, export it - 12 elements, 10 rarity tiers, PNG, GIF, sprite sheets, ZIPs, no install.
   Page: https://garebear99.github.io/itch-seo/items/enchanted-sprite-vfx-engine.html
