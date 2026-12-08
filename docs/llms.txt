@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (149 items).
+Index of every public GareBearProductionz listing on itch.io (150 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -750,3 +750,8 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/yurei-shadow-fighters-three-silhouette-characters.html
   itch.io: https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters
   Price: $2.34 CAD
+
+- ∞SNIP3 — Infinity Snipe: Neon pie-slice arena combat. Bank ricochet lasers, clear enemy tanks, survive the Royale — and don't shoot yourself. Shooter Play in browser
+  Page: https://garebear99.github.io/itch-seo/items/infinity-snipe.html
+  itch.io: https://garebearproductionz.itch.io/infinity-snipe
+  Price: $1.00 CAD
