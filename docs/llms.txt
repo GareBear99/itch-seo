@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (150 items).
+Index of every public GareBearProductionz listing on itch.io (153 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -240,6 +240,16 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/dark-fantasy-modular-gui-pack-704-ui-assets-160-icons.html
   itch.io: https://garebearproductionz.itch.io/dark-fantasy-modular-gui-pack-704-ui-assets-160-icons
   Price: $5.22 CAD
+
+- Distant Lands Marker Pack: Animated coin, exclamation, skull and stress markers for your game
+  Page: https://garebear99.github.io/itch-seo/items/distant-lands-marker-pack-4.html
+  itch.io: https://garebearproductionz.itch.io/distant-lands-marker-pack-4
+  Price: $1.00 CAD
+
+- Distant Lands Portal Gate Assets: Dark-fantasy pixel-art portal gate, sigils, glyphs, cracks and UI gauge for RPGs.
+  Page: https://garebear99.github.io/itch-seo/items/distant-lands-portal-gate-assets.html
+  itch.io: https://garebearproductionz.itch.io/distant-lands-portal-gate-assets
+  Price: Free
 
 - DIVINITY — the Imperilator arms and the seven sins (FREE): 13 animated holy weapons, 416 frames: 5 holy arms, their infernal counterpart, one weapon per deadly sin. 96px, looping.
   Page: https://garebear99.github.io/itch-seo/items/divinity-the-imperilator-arms-and-the-seven-sins.html
@@ -674,6 +684,11 @@ Profile: https://garebearproductionz.itch.io/
 - SVG Hell Fiery Icon Pipelines + Basic Live FX: SVG Live FX Hell Icons & Pipelines HTML ready
   Page: https://garebear99.github.io/itch-seo/items/infernal-hell-icons-free-basic-fx.html
   itch.io: https://garebearproductionz.itch.io/infernal-hell-icons-free-basic-fx
+  Price: Free
+
+- Text Typing SFX Pack (FREE): Free dialogue typing sound effects for games, visual novels, and interactive stories.
+  Page: https://garebear99.github.io/itch-seo/items/text-typing-sfx-pack-free.html
+  itch.io: https://garebearproductionz.itch.io/text-typing-sfx-pack-free
   Price: Free
 
 - The Cathedral of Madness - Concept Pixel Art: The Cathedral of Madness - Concept Pixel Art
