@@ -389,7 +389,7 @@ Profile: https://garebearproductionz.itch.io/
 - Geometric Relic Ciphers: Four relics + advanced moving cipher. Gold podiums free demo.
   Page: https://garebear99.github.io/itch-seo/items/geometric-relic-ciphers.html
   itch.io: https://garebearproductionz.itch.io/geometric-relic-ciphers
-  Price: $1.00 CAD
+  Price: Free
 
 - Glasses Marker 12-Pack: Animated glasses markers for your game
   Page: https://garebear99.github.io/itch-seo/items/glasses-marker-12-pack.html
