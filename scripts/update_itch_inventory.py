@@ -842,7 +842,32 @@ def update_manifest(enrich_details: bool = True, limit: int | None = None) -> tu
     old_items = old_manifest.get("items", [])
     existing_by_slug = {slug_from_url(i.get("url", "")): i for i in old_items}
 
-    profile_html = fetch(PROFILE_URL)
+    try:
+        profile_html = fetch(PROFILE_URL)
+    except RuntimeError as exc:
+        # itch rate-limits GitHub runner IPs (HTTP 429) for days at a time.
+        # A refresh that cannot fetch must keep the committed inventory and
+        # succeed with a warning, not fail the scheduled job every run and
+        # bury real failures in notification noise. Only hard-fail when
+        # there is no existing inventory to fall back on.
+        if not old_items:
+            raise
+        print(f"::warning::itch profile fetch failed ({exc}); "
+              f"keeping existing inventory of {len(old_items)} items unchanged")
+        report = {
+            "generatedAt": now_iso(),
+            "profileUrl": PROFILE_URL,
+            "itemsParsed": 0,
+            "itemsWritten": len(old_items),
+            "mediaReadyItems": old_manifest.get("summary", {}).get("mediaReadyItems", 0),
+            "mediaVerification": {},
+            "detailEnriched": 0,
+            "detailStatus": [],
+            "diff": {"added": [], "removed": [], "priceChanged": [], "changed": []},
+            "changed": False,
+            "fetchFailed": str(exc),
+        }
+        return old_manifest, load_json(PRICE_HISTORY_PATH, {}), report
     blocks = split_profile_item_blocks(profile_html)
     scraped = []
     seen = set()
