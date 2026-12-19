@@ -324,6 +324,14 @@ def build_site() -> dict:
             build_category_page(cat, cat_items), encoding="utf-8")
         pages.append(f"categories/{cat}.html")
 
+    # Prune stale pages: an item/category removed from the inventory must
+    # not leave its old HTML behind, or sitemap validation fails forever
+    # (file exists but is no longer listed).
+    keep = set(pages)
+    for sub in ("items", "categories"):
+        for stale in (DOCS / sub).glob("*.html"):
+            if f"{sub}/{stale.name}" not in keep:
+                stale.unlink()
     (DOCS / "index.html").write_text(build_home(items), encoding="utf-8")
     (DOCS / "sitemap.xml").write_text(build_sitemap(pages), encoding="utf-8")
     (DOCS / "robots.txt").write_text(build_robots(), encoding="utf-8")
