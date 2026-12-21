@@ -484,7 +484,7 @@ Profile: https://garebearproductionz.itch.io/
 - Iron Coronation X Dark Domination: Iron Coronation X Dark Domination
   Page: https://garebear99.github.io/itch-seo/items/iron-coronation-x-dark-domination.html
   itch.io: https://garebearproductionz.itch.io/iron-coronation-x-dark-domination
-  Price: See itch.io
+  Price: Free
 
 - Japanese Dojo Tileset (FREE): A top-down 16x16 dojo tileset, 4 colours: tatami, shoji walls, doors, torii, sword rack, armour stand, walking student.
   Page: https://garebear99.github.io/itch-seo/items/japanese-dojo-tileset-free.html
