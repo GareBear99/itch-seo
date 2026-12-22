@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (171 items).
+Index of every public GareBearProductionz listing on itch.io (170 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -266,11 +266,6 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/divinity-the-imperilator-arms-and-the-seven-sins
   Price: Free
 
-- Doge Shiba Marker 4-Pack: Animated Doge Shiba markers for your game
-  Page: https://garebear99.github.io/itch-seo/items/doge-shiba-marker-4-pack.html
-  itch.io: https://garebearproductionz.itch.io/doge-shiba-marker-4-pack
-  Price: $1.35 CAD
-
 - Doom Style Ray Cast Engine & Asset Pack: VOIDWALK: a from-scratch Doom-style raycaster in vanilla JS, 2D canvas, DDA walls, floorcasting, procedural textures.
   Page: https://garebear99.github.io/itch-seo/items/doom-style-ray-trace-engine-asset-pack.html
   itch.io: https://garebearproductionz.itch.io/doom-style-ray-trace-engine-asset-pack
@@ -321,7 +316,7 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/evil-eye-four-pack
   Price: $0.67 CAD
 
-- Face Marker Emotes — Full Pack 18: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games.
+- Face Marker Emotes — Full Pack 22: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games.
   Page: https://garebear99.github.io/itch-seo/items/distant-lands-face-marker-pack-6.html
   itch.io: https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6
   Price: $1.67 CAD
