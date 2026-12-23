@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (170 items).
+Index of every public GareBearProductionz listing on itch.io (169 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -316,7 +316,7 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/evil-eye-four-pack
   Price: $0.67 CAD
 
-- Face Marker Emotes — Full Pack 22: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games.
+- Face Marker Emotes — Full Pack 34: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games.
   Page: https://garebear99.github.io/itch-seo/items/distant-lands-face-marker-pack-6.html
   itch.io: https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6
   Price: $1.67 CAD
@@ -380,11 +380,6 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/geometric-relic-ciphers.html
   itch.io: https://garebearproductionz.itch.io/geometric-relic-ciphers
   Price: Free
-
-- Glasses Marker 12-Pack: Animated glasses markers for your game
-  Page: https://garebear99.github.io/itch-seo/items/glasses-marker-12-pack.html
-  itch.io: https://garebearproductionz.itch.io/glasses-marker-12-pack
-  Price: $1.89 CAD
 
 - Gooners Grove - Free Asset Pack: Maris the shark girl, Opal the octopus girl, Vera the crocodile girl. They transform when they're wet.
   Page: https://garebear99.github.io/itch-seo/items/gooners-grove.html
