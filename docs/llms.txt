@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (169 items).
+Index of every public GareBearProductionz listing on itch.io (163 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -111,6 +111,11 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/alien-invasion-live-animated-backdrop-layers
   Price: $3.50 CAD
 
+- All Crowds Complete: Arena + Pharaoh crowds plus operators: 1,150 spectators in 10 races + 26 animated operators
+  Page: https://garebear99.github.io/itch-seo/items/all-crowds-complete.html
+  itch.io: https://garebearproductionz.itch.io/all-crowds-complete
+  Price: $1.25 CAD
+
 - Animated VFX UI Pack - 80+ Assets: 80 animated UI effects, 4-theme, Spectral, Blood, Bone, Holy Void, panels, buttons, bars, overlays, offline Asset Studio
   Page: https://garebear99.github.io/itch-seo/items/animated-vfx-ui-pack-80-assets.html
   itch.io: https://garebearproductionz.itch.io/animated-vfx-ui-pack-80-assets
@@ -136,11 +141,6 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames
   Price: $2.88 CAD
 
-- Arena Crowds Collection Vol 1 - 700 Assets: Arena Crowds Collection Vol 1 - 700 Assets
-  Page: https://garebear99.github.io/itch-seo/items/arena-crowds-collection.html
-  itch.io: https://garebearproductionz.itch.io/arena-crowds-collection
-  Price: $2.22 CAD
-
 - Avatar Generator — 2.4 Billion Succubus Combinations: Build your succubus. 2,419,200,000 combinations across 13 groups — scales, hair, horns, wings, eyes, outfits, tails. Play in browser
   Page: https://garebear99.github.io/itch-seo/items/avatar-generator.html
   itch.io: https://garebearproductionz.itch.io/avatar-generator
@@ -161,35 +161,15 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/boss-backgrounds-free-pack
   Price: Free
 
-- Brick Floors Vol 4: Brick floors in six colors — parquet and paver patterns for rooms, levels, and scenery
-  Page: https://garebear99.github.io/itch-seo/items/brick-floors-vol-4.html
-  itch.io: https://garebearproductionz.itch.io/brick-floors-vol-4
-  Price: $1.49 CAD
-
-- Brick Room Vol 5: Brick room walls, floors, and animated doors for rooms, levels, and scenery
-  Page: https://garebear99.github.io/itch-seo/items/brick-room-vol-5.html
-  itch.io: https://garebearproductionz.itch.io/brick-room-vol-5
-  Price: $2.49 CAD
-
 - Brick Wall Border - Free Pixel Art Wall and Border: Free brick wall tile and ornate border from The Machine. One palette.
   Page: https://garebear99.github.io/itch-seo/items/brick-wall-border.html
   itch.io: https://garebearproductionz.itch.io/brick-wall-border
   Price: Free
 
-- Brick Wall Pack Vol 1: 12 brick wall variants with 24 tiles, 12 backgrounds, and border assets.
-  Page: https://garebear99.github.io/itch-seo/items/brick-wall-pack-vol-1.html
-  itch.io: https://garebearproductionz.itch.io/brick-wall-pack-vol-1
-  Price: $1.34 CAD
-
-- Brick Wall Pack Vol 2: Basketweave and Flemish brick walls in 6 colors — 24 tiles, 12 backgrounds, and border assets.
-  Page: https://garebear99.github.io/itch-seo/items/brick-wall-pack-vol-2.html
-  itch.io: https://garebearproductionz.itch.io/brick-wall-pack-vol-2
-  Price: $1.34 CAD
-
-- Brick Wall Pack Vol 3: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery.
+- Brick Wall Pack Complete Vol 1-5: Animated glowing brick walls in six themes — 12 pulse and flow variants for walls, backgrounds, and scenery.
   Page: https://garebear99.github.io/itch-seo/items/brick-wall-pack-vol-3.html
   itch.io: https://garebearproductionz.itch.io/brick-wall-pack-vol-3
-  Price: $1.79 CAD
+  Price: $1.57 CAD
 
 - Cash Cloud Sprite Pack (FREE): A clean vector currency pack for game UI: symbol, sigil, pulse, rain, loader spinner, animated loops. SVG and PNG.
   Page: https://garebear99.github.io/itch-seo/items/cash-cloud.html
@@ -551,11 +531,6 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/pharaohs-sands-bundle-oasis-tilemap-wasteland-add-on
   Price: $1.25 CAD
 
-- Pharaoh's Sands Operators: 26 animated operators from the Pharaoh's Sands fleet: 22 crew + 4 UFO pilots, loops on transparent backgrounds.
-  Page: https://garebear99.github.io/itch-seo/items/pharaohs-sands-operators.html
-  itch.io: https://garebearproductionz.itch.io/pharaohs-sands-operators
-  Price: $1.25 CAD
-
 - Pharaoh's Sands Warriors: 20 mini desert soldiers: 5 roles x 4 teams, walk, spear, khopesh, bow and staff. Pixel art for your game.
   Page: https://garebear99.github.io/itch-seo/items/pharaohs-sands-warriors.html
   itch.io: https://garebearproductionz.itch.io/pharaohs-sands-warriors
@@ -565,11 +540,6 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/pharaohs-sands-desert-sun-court-arena-kit.html
   itch.io: https://garebearproductionz.itch.io/pharaohs-sands-desert-sun-court-arena-kit
   Price: $4.20 CAD
-
-- Pharaoh’s Sands Crowds - 450 Assets: Pharaoh’s Sands Crowds - 450 Assets
-  Page: https://garebear99.github.io/itch-seo/items/pharaohs-sands-crowds.html
-  itch.io: https://garebearproductionz.itch.io/pharaohs-sands-crowds
-  Price: $2.22 CAD
 
 - Pixel Abyssal Teleportation Device: An abyssal teleportation device - pedestal sprite in PNG and SVG - for portals, shrines, dark ritual scenes in your game
   Page: https://garebear99.github.io/itch-seo/items/pixel-abyssal-teleporter.html
