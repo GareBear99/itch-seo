@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (163 items).
+Index of every public GareBearProductionz listing on itch.io (165 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -254,7 +254,7 @@ Profile: https://garebearproductionz.itch.io/
 - Elemental Wisp Sprite Pack: 8 elemental wisps, Graveglow, Nightveil, Bloodwick and more - 96 animation sets, 832 frames, 48 abilities, Wisp Studio.
   Page: https://garebear99.github.io/itch-seo/items/elemental-wisp-sprite-pack.html
   itch.io: https://garebearproductionz.itch.io/elemental-wisp-sprite-pack
-  Price: $1.49 CAD
+  Price: $2.49 CAD
 
 - Elven Fantasy Gate 3-Pack: Three animated flush-frame fantasy double doors for dungeons and temples — .blend, .fbx, .glb, .obj
   Page: https://garebear99.github.io/itch-seo/items/elven-fantasy-gate-3-pack.html
@@ -359,6 +359,11 @@ Profile: https://garebearproductionz.itch.io/
 - Geometric Relic Ciphers: Four relics + advanced moving cipher. Gold podiums free demo.
   Page: https://garebear99.github.io/itch-seo/items/geometric-relic-ciphers.html
   itch.io: https://garebearproductionz.itch.io/geometric-relic-ciphers
+  Price: Free
+
+- GlueMaid Lite — Free Zero-Latency Bus Glue Compressor: Free macro bus glue compressor for macOS, Windows and Linux. One Glue knob, 0 samples latency. VST3 / AU / Standalone.
+  Page: https://garebear99.github.io/itch-seo/items/gluemaid-lite.html
+  itch.io: https://garebearproductionz.itch.io/gluemaid-lite
   Price: Free
 
 - Gooners Grove - Free Asset Pack: Maris the shark girl, Opal the octopus girl, Vera the crocodile girl. They transform when they're wet.
@@ -674,6 +679,11 @@ Profile: https://garebearproductionz.itch.io/
 - Slash FX 101 (FREE): 101 free slash effects - a tenth of 1001. 6 forms, 10 beams, 5 severities, 96px grid, each cut recorded from its seed
   Page: https://garebear99.github.io/itch-seo/items/slash-fx-101.html
   itch.io: https://garebearproductionz.itch.io/slash-fx-101
+  Price: Free
+
+- SpaceMaid — Free Algorithmic Reverb for macOS (VST3 / AU / Standalone): Free algorithmic reverb for macOS — dry clean, colour on wet tail only, zero reported latency. VST3 / AU / Standalone.
+  Page: https://garebear99.github.io/itch-seo/items/spacemaid.html
+  itch.io: https://garebearproductionz.itch.io/spacemaid
   Price: Free
 
 - Spectral Icon SVG Pipeline Kit: 8 spectral SVG and PNG icons for instant pipeline use - crisp from 16×16 HUD icons to 4K menu art, ghost, realm UI.
