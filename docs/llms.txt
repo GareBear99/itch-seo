@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (165 items).
+Index of every public GareBearProductionz listing on itch.io (166 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -344,7 +344,7 @@ Profile: https://garebearproductionz.itch.io/
 - Frostbound Arena - Winter Pixel Arena Kit (Tileset, Heroes, Enemies, Boss, UI, SFX + Music): Winter arena kit: 16×16 autotile tileset, parallax, 3 heroes, 5 enemies, Frost Giant boss, 74 SFX, 5 music tracks
   Page: https://garebear99.github.io/itch-seo/items/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music.html
   itch.io: https://garebearproductionz.itch.io/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music
-  Price: Free
+  Price: $2.50 CAD
 
 - FrostFall - Christmas Elves: Two packs in one: a snowbound gothic village at night plus 12 Christmas elves with gift bombs, huts and rain FX.
   Page: https://garebear99.github.io/itch-seo/items/frostfall-christmas-elves.html
@@ -361,7 +361,12 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/geometric-relic-ciphers
   Price: Free
 
-- GlueMaid Lite — Free Zero-Latency Bus Glue Compressor: Free macro bus glue compressor for macOS, Windows and Linux. One Glue knob, 0 samples latency. VST3 / AU / Standalone.
+- Gilded City - Night Skyline, Railway and Bullet Train | Pixel Art Parallax City Backdrop + Separate Skyscraper Sprites: A gold-lit night city with a bullet train: every tower its own sprite, shine and windows separate.
+  Page: https://garebear99.github.io/itch-seo/items/gilded-city-night-skyline-railway-and-bullet-train.html
+  itch.io: https://garebearproductionz.itch.io/gilded-city-night-skyline-railway-and-bullet-train
+  Price: $3.99 CAD
+
+- GlueMaid Lite — Free Zero-Latency Bus Glue Compressor by TizWildin: Free macro bus glue compressor for macOS, Windows and Linux. One Glue knob, 0 samples latency. VST3 / AU / Standalone.
   Page: https://garebear99.github.io/itch-seo/items/gluemaid-lite.html
   itch.io: https://garebearproductionz.itch.io/gluemaid-lite
   Price: Free
