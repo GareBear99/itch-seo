@@ -344,7 +344,7 @@ Profile: https://garebearproductionz.itch.io/
 - Frostbound Arena - Winter Pixel Arena Kit (Tileset, Heroes, Enemies, Boss, UI, SFX + Music): Winter arena kit: 16×16 autotile tileset, parallax, 3 heroes, 5 enemies, Frost Giant boss, 74 SFX, 5 music tracks
   Page: https://garebear99.github.io/itch-seo/items/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music.html
   itch.io: https://garebearproductionz.itch.io/frostbound-arena-winter-pixel-arena-kit-tileset-heroes-enemies-boss-ui-sfx-music
-  Price: $2.50 CAD
+  Price: $1.25 CAD
 
 - FrostFall - Christmas Elves: Two packs in one: a snowbound gothic village at night plus 12 Christmas elves with gift bombs, huts and rain FX.
   Page: https://garebear99.github.io/itch-seo/items/frostfall-christmas-elves.html
