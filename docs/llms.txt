@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (167 items).
+Index of every public GareBearProductionz listing on itch.io (168 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -296,9 +296,9 @@ Profile: https://garebearproductionz.itch.io/
   itch.io: https://garebearproductionz.itch.io/evil-eye-four-pack
   Price: $0.67 CAD
 
-- Face Marker Emotes — Full Pack 34: Bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games.
-  Page: https://garebear99.github.io/itch-seo/items/distant-lands-face-marker-pack-6.html
-  itch.io: https://garebearproductionz.itch.io/distant-lands-face-marker-pack-6
+- Face Marker Emotes — Full Pack 34: 34 bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games
+  Page: https://garebear99.github.io/itch-seo/items/face-marker-emotes-full-pack-34.html
+  itch.io: https://garebearproductionz.itch.io/face-marker-emotes-full-pack-34
   Price: $1.67 CAD
 
 - FireBall Generator & Formula/Sprite Exporter: FireBall Generator & Formula/Sprite Exporter
@@ -354,7 +354,7 @@ Profile: https://garebearproductionz.itch.io/
 - GENERATOR: RIFT ASCENT — Infinite Heat: Play Infinite Heat free in your browser. Unlock the full game - Prestige Cycle, daily challenges, no ads - for . Action Play in browser
   Page: https://garebear99.github.io/itch-seo/items/generator-rift-ascent-infinite-heat.html
   itch.io: https://garebearproductionz.itch.io/generator-rift-ascent-infinite-heat
-  Price: $1.49 CAD
+  Price: Free
 
 - Geometric Relic Ciphers: Four relics + advanced moving cipher. Gold podiums free demo.
   Page: https://garebear99.github.io/itch-seo/items/geometric-relic-ciphers.html
@@ -820,6 +820,11 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/void-relic-gate.html
   itch.io: https://garebearproductionz.itch.io/void-relic-gate
   Price: $2.50 CAD
+
+- Watcher Eye + Contact Lenses + Red Doom: Python exact: amber, Red Doom & 6 lenses. HTML: Marbled Vein playable in browser.
+  Page: https://garebear99.github.io/itch-seo/items/watcher-eye-contact-lenses.html
+  itch.io: https://garebearproductionz.itch.io/watcher-eye-contact-lenses
+  Price: $1.00 CAD
 
 - Wraith Necropolis Gate Backdrop & Layers FREE: A free wraith necropolis gate backdrop, separated layers — 1280×720 PNG, export ZIP, SkyLayers for your dark scene.
   Page: https://garebear99.github.io/itch-seo/items/wraith-necropolis-gate-backdrop.html
