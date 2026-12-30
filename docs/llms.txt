@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (168 items).
+Index of every public GareBearProductionz listing on itch.io (169 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -334,6 +334,11 @@ Profile: https://garebearproductionz.itch.io/
 - Free Pixel SVG Portrait Asset Builder Kit (Generator & Pack): A free pixel portrait builder kit and generator — build SVG pixel portraits for characters, NPCs and dialogue screens.
   Page: https://garebear99.github.io/itch-seo/items/cool-pixel-portraits.html
   itch.io: https://garebearproductionz.itch.io/cool-pixel-portraits
+  Price: Free
+
+- Free Steampunk Robot Heads - 3 Animated Pixel Sprites: 3 animated steampunk robot heads + Boiler Bot full robot. 4-frame loops, transparent PNGs, sheets & GIFs. Free.
+  Page: https://garebear99.github.io/itch-seo/items/free-steampunk-robot-heads.html
+  itch.io: https://garebearproductionz.itch.io/free-steampunk-robot-heads
   Price: Free
 
 - FreeEQ8 (Most Advanced EQ OpenSource): 'Most Advanced Free EQ OpenSource'
@@ -824,7 +829,7 @@ Profile: https://garebearproductionz.itch.io/
 - Watcher Eye + Contact Lenses + Red Doom: Python exact: amber, Red Doom & 6 lenses. HTML: Marbled Vein playable in browser.
   Page: https://garebear99.github.io/itch-seo/items/watcher-eye-contact-lenses.html
   itch.io: https://garebearproductionz.itch.io/watcher-eye-contact-lenses
-  Price: $1.00 CAD
+  Price: $1.12 CAD
 
 - Wraith Necropolis Gate Backdrop & Layers FREE: A free wraith necropolis gate backdrop, separated layers — 1280×720 PNG, export ZIP, SkyLayers for your dark scene.
   Page: https://garebear99.github.io/itch-seo/items/wraith-necropolis-gate-backdrop.html
