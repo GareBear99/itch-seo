@@ -774,7 +774,7 @@ Profile: https://garebearproductionz.itch.io/
 - The Machine - Steampunk Boss + Clockwork Minions (Animated Pixel Art Bundle): An animated brass boss machine-face with a full fight kit, plus 24 clockwork minions. One palette.
   Page: https://garebear99.github.io/itch-seo/items/the-machine-steampunk-boss-clockwork-minions.html
   itch.io: https://garebearproductionz.itch.io/the-machine-steampunk-boss-clockwork-minions
-  Price: $3.59 CAD
+  Price: $3.99 CAD
 
 - The Reef Code: ASCII reef aquarium with a clownfish, sentinel minnows, Carlos the crab, the starfish, and a sea serpent ritual clock. Play in browser
   Page: https://garebear99.github.io/itch-seo/items/the-reef-code.html
