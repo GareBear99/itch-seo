@@ -1,6 +1,6 @@
 # GareBearProductionz itch index
 
-Index of every public GareBearProductionz listing on itch.io (169 items).
+Index of every public GareBearProductionz listing on itch.io (170 items).
 Home: https://garebear99.github.io/itch-seo/
 Profile: https://garebearproductionz.itch.io/
 
@@ -29,7 +29,7 @@ Profile: https://garebearproductionz.itch.io/
 - 120 Elemental VFX Pixel Abilities & Icons: 120 animated magic effects, 12 families, fire, frost, blood, void and more, 960 frames, 120 icons, Godot/Unity guides
   Page: https://garebear99.github.io/itch-seo/items/120-elemental-vfx-pixel-abilities-icons.html
   itch.io: https://garebearproductionz.itch.io/120-elemental-vfx-pixel-abilities-icons
-  Price: $2.16 CAD
+  Price: $2.23 CAD
 
 - 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1: 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1
   Page: https://garebear99.github.io/itch-seo/items/10-svg-programmable-live-backdrop-pipelines.html
@@ -59,7 +59,7 @@ Profile: https://garebearproductionz.itch.io/
 - 40 animated Pixel FX Pack - Dash, Land, Impact: 40 animated effect strips. 8 recolour sets. 264 PNGs
   Page: https://garebear99.github.io/itch-seo/items/40-animated-pixel-fx-pack-dash-land-impact.html
   itch.io: https://garebearproductionz.itch.io/40-animated-pixel-fx-pack-dash-land-impact
-  Price: $2.88 CAD
+  Price: $2.97 CAD
 
 - 808 Producer Kit: 94 hand-crafted 808 bass samples — every chromatic key, 7 characters, BPM-synced tails. Trap, drill, hip-hop ready.
   Page: https://garebear99.github.io/itch-seo/items/808-producer-kit.html
@@ -134,12 +134,12 @@ Profile: https://garebearproductionz.itch.io/
 - Arcanum I - Part 1— Animated Pixel Spell Effects (75 effects, 1,200 frames): 75 animated spell effects: 25 archetypes through fire, ice, arcane, 1,200 frames - each element its own physics profile.
   Page: https://garebear99.github.io/itch-seo/items/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames.html
   itch.io: https://garebearproductionz.itch.io/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames
-  Price: $1.78 CAD
+  Price: $1.84 CAD
 
 - Arcanum I - Part 2 — Animated Pixel Spell Abilities (23 spells, 752 frames): 23 spell abilities, 752 frames - 13 base spells, 5 Mythos one-shots, 5 looping channeled spells, Python generators.
   Page: https://garebear99.github.io/itch-seo/items/arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames.html
   itch.io: https://garebearproductionz.itch.io/arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames
-  Price: $2.88 CAD
+  Price: $2.97 CAD
 
 - Avatar Generator — 2.4 Billion Succubus Combinations: Build your succubus. 2,419,200,000 combinations across 13 groups — scales, hair, horns, wings, eyes, outfits, tails. Play in browser
   Page: https://garebear99.github.io/itch-seo/items/avatar-generator.html
@@ -179,12 +179,12 @@ Profile: https://garebearproductionz.itch.io/
 - Celestial Event Moons + Dynamic Generator Engine: Celestial Event Moons + Dynamic Generator Engine
   Page: https://garebear99.github.io/itch-seo/items/celestial-event-moons.html
   itch.io: https://garebearproductionz.itch.io/celestial-event-moons
-  Price: $1.62 CAD
+  Price: $1.67 CAD
 
 - Chaos Arcanum Part 1 - Blood FX & More: Chaos Magic & Blood FX/Slashes
   Page: https://garebear99.github.io/itch-seo/items/ichor-glyph.html
   itch.io: https://garebearproductionz.itch.io/ichor-glyph
-  Price: $1.13 CAD
+  Price: $1.17 CAD
 
 - Cinder Wastes - 283 Assets: 283 assets. Volcanic wasteland backdrop + 4-phase lava floor for side-view games. 34 colours, animated, commercial OK.
   Page: https://garebear99.github.io/itch-seo/items/cinder-wastes.html
@@ -414,7 +414,7 @@ Profile: https://garebearproductionz.itch.io/
 - HEMORRHAGE - Chaos Blood FX: 40 effects across 8 forms, 128px, 12 frames.
   Page: https://garebear99.github.io/itch-seo/items/hemorrhage-blood-fx.html
   itch.io: https://garebearproductionz.itch.io/hemorrhage-blood-fx
-  Price: $0.97 CAD
+  Price: $1.00 CAD
 
 - HollowRealms Bundle — Ember Forge + Mirewood Swamp + Sunken Library + Sunken Despair — 4 Animated Pixel Scene Packs: Three animated 480×270 parallax pixel-art scene packs with floors, fences, FX and props.
   Page: https://garebear99.github.io/itch-seo/items/ember-forge-mirewood-swamp-sunken-library.html
@@ -444,12 +444,12 @@ Profile: https://garebearproductionz.itch.io/
 - Impact FX - Halloween Edition | Pixel Spooky VFX + SFX Pack: 10 spooky animated VFX in 4 colourways, exploding pumpkins, drifting ghosts, bat swarms, lightning, 36 SFX, 292 frames.
   Page: https://garebear99.github.io/itch-seo/items/impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack.html
   itch.io: https://garebearproductionz.itch.io/impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack
-  Price: $1.62 CAD
+  Price: $1.67 CAD
 
 - IMPACT FX - Pixel Combat VFX + SFX Pack: 13 animated combat VFX in 4 palettes - slashes, hit sparks, muzzle flashes, explosions, 33 SFX, 364 frames, atlas.
   Page: https://garebear99.github.io/itch-seo/items/impact-fx-pixel-combat-vfx-sfx-pack.html
   itch.io: https://garebearproductionz.itch.io/impact-fx-pixel-combat-vfx-sfx-pack
-  Price: $0.78 CAD
+  Price: $0.80 CAD
 
 - Impact FX Advanced - 12 Hero Pixel VFX | Meteor, Black Hole, Portal, Tornado & More: Impact FX: Advanced Hero Series
   Page: https://garebear99.github.io/itch-seo/items/impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more.html
@@ -680,6 +680,11 @@ Profile: https://garebearproductionz.itch.io/
   Page: https://garebear99.github.io/itch-seo/items/skyborne-airship-fleet.html
   itch.io: https://garebearproductionz.itch.io/skyborne-airship-fleet
   Price: $2.24 CAD
+
+- SkyDocks (FREE): Sky dock & airship pixel art asset pack — 515 files, v1.0.0
+  Page: https://garebear99.github.io/itch-seo/items/skydocks.html
+  itch.io: https://garebearproductionz.itch.io/skydocks
+  Price: Free
 
 - SLAGWORKS: CinderHaul - 6 Map Animated Tileset 1,910 Sprites: Six 32x32 industrial tilesets - magma, molten steel, coolant, sewage, runoff, cold storage - 1,910 sprites, 34 palettes.
   Page: https://garebear99.github.io/itch-seo/items/slagworks-cinderhaul-6-map-animated-tileset.html
