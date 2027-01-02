@@ -29,12 +29,12 @@ Profile: https://garebearproductionz.itch.io/
 - 120 Elemental VFX Pixel Abilities & Icons: 120 animated magic effects, 12 families, fire, frost, blood, void and more, 960 frames, 120 icons, Godot/Unity guides
   Page: https://garebear99.github.io/itch-seo/items/120-elemental-vfx-pixel-abilities-icons.html
   itch.io: https://garebearproductionz.itch.io/120-elemental-vfx-pixel-abilities-icons
-  Price: $2.23 CAD
+  Price: $2.49 CAD
 
 - 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1: 20+ SVG Programmable Live Backdrop Pipelines & Layers Vol 1
   Page: https://garebear99.github.io/itch-seo/items/10-svg-programmable-live-backdrop-pipelines.html
   itch.io: https://garebearproductionz.itch.io/10-svg-programmable-live-backdrop-pipelines
-  Price: $3.35 CAD
+  Price: $3.75 CAD
 
 - 256 pixel runes, glyphs & symbols that write themselves: Arcanum II - Part 2: 256 VFX Runes/Symbols
   Page: https://garebear99.github.io/itch-seo/items/256-pixel-runes-glyphs-symbols-that-write-themselves.html
@@ -59,12 +59,12 @@ Profile: https://garebearproductionz.itch.io/
 - 40 animated Pixel FX Pack - Dash, Land, Impact: 40 animated effect strips. 8 recolour sets. 264 PNGs
   Page: https://garebear99.github.io/itch-seo/items/40-animated-pixel-fx-pack-dash-land-impact.html
   itch.io: https://garebearproductionz.itch.io/40-animated-pixel-fx-pack-dash-land-impact
-  Price: $2.97 CAD
+  Price: $3.33 CAD
 
 - 808 Producer Kit: 94 hand-crafted 808 bass samples — every chromatic key, 7 characters, BPM-synced tails. Trap, drill, hip-hop ready.
   Page: https://garebear99.github.io/itch-seo/items/808-producer-kit.html
   itch.io: https://garebearproductionz.itch.io/808-producer-kit
-  Price: $0.91 CAD
+  Price: $1.37 CAD
 
 - A Devil's Game - Hellfire Arena Kit: Build your own devil's court — a complete side-view hell arena kit. Tileset, parallax backdrop, demon crowds.
   Page: https://garebear99.github.io/itch-seo/items/a-devils-game-hellfire-arena-kit.html
@@ -74,37 +74,37 @@ Profile: https://garebearproductionz.itch.io/
 - AA Indie Demon Sprite Sheet Generator Formula V1: A demon sprite-sheet generator formula - deterministic asset generation for your own demon sprites, fast, repeatable.
   Page: https://garebear99.github.io/itch-seo/items/demon-sprite-sheet-generator.html
   itch.io: https://garebearproductionz.itch.io/demon-sprite-sheet-generator
-  Price: $2.23 CAD
+  Price: $2.49 CAD
 
 - AAAA Indie Dynamic Merchant Cart: Merchant Dynamic Environment Engine
   Page: https://garebear99.github.io/itch-seo/items/indie-dynamic-merchant-cart.html
   itch.io: https://garebearproductionz.itch.io/indie-dynamic-merchant-cart
-  Price: $13.40 CAD
+  Price: $15.00 CAD
 
 - AAAA Layered Mountain Dynamic Sky Live Backdrop Engine: AAAA Layered Mountain Dynamic Sky Live Backdrop Engine
   Page: https://garebear99.github.io/itch-seo/items/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine.html
   itch.io: https://garebearproductionz.itch.io/aaaa-layered-mountain-dynamic-sky-live-backdrop-engine
-  Price: $1.00 CAD
+  Price: $1.12 CAD
 
 - AAAA Pixel Combat Timeline Engine: Early Access - Hitbox, Hurtbox, Attack State, Knockback & Animation Metadata Forge
   Page: https://garebear99.github.io/itch-seo/items/aaaa-pixel-combat-timeline-engine.html
   itch.io: https://garebearproductionz.itch.io/aaaa-pixel-combat-timeline-engine
-  Price: $10.05 CAD
+  Price: $11.25 CAD
 
 - AAAA Sprite Fusion, Metamorphosis & Equation Spine Engine: AAAA Sprite Fusion, Metamorphosis & Equation Spine Engine
   Page: https://garebear99.github.io/itch-seo/items/aaaa-sprite-fusion-metamorphosis-equation-spine-engine.html
   itch.io: https://garebearproductionz.itch.io/aaaa-sprite-fusion-metamorphosis-equation-spine-engine
-  Price: $16.75 CAD
+  Price: $18.75 CAD
 
 - AAAA Sprite Mutation & Continuity Engine & Exporter: AAAA Sprite Mutation & Continuity Engine & Exporter
   Page: https://garebear99.github.io/itch-seo/items/sprite-color-effect-mutator-engine.html
   itch.io: https://garebearproductionz.itch.io/sprite-color-effect-mutator-engine
-  Price: $7.37 CAD
+  Price: $8.25 CAD
 
 - Action Command Charge Formula: A real-time radial timing engine for RPG timed hits, parries - six elemental paths, hit the window, export spritesheets.
   Page: https://garebear99.github.io/itch-seo/items/action-command-charge-formula.html
   itch.io: https://garebearproductionz.itch.io/action-command-charge-formula
-  Price: $0.67 CAD
+  Price: $0.75 CAD
 
 - ALIEN INVASION!!! 2D UFO Live Pixel Animated Backdrop & Layers: ALIEN INVASION!!! 2D UFO Live Pixel Animated Backdrop & Layers
   Page: https://garebear99.github.io/itch-seo/items/alien-invasion-live-animated-backdrop-layers.html
@@ -134,12 +134,12 @@ Profile: https://garebearproductionz.itch.io/
 - Arcanum I - Part 1— Animated Pixel Spell Effects (75 effects, 1,200 frames): 75 animated spell effects: 25 archetypes through fire, ice, arcane, 1,200 frames - each element its own physics profile.
   Page: https://garebear99.github.io/itch-seo/items/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames.html
   itch.io: https://garebearproductionz.itch.io/arcanum-i-part-1-animated-pixel-spell-effects-75-effects-1200-frames
-  Price: $1.84 CAD
+  Price: $2.06 CAD
 
 - Arcanum I - Part 2 — Animated Pixel Spell Abilities (23 spells, 752 frames): 23 spell abilities, 752 frames - 13 base spells, 5 Mythos one-shots, 5 looping channeled spells, Python generators.
   Page: https://garebear99.github.io/itch-seo/items/arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames.html
   itch.io: https://garebearproductionz.itch.io/arcanum-i-part-2-animated-pixel-spell-abilities-23-spells-752-frames
-  Price: $2.97 CAD
+  Price: $3.33 CAD
 
 - Avatar Generator — 2.4 Billion Succubus Combinations: Build your succubus. 2,419,200,000 combinations across 13 groups — scales, hair, horns, wings, eyes, outfits, tails. Play in browser
   Page: https://garebear99.github.io/itch-seo/items/avatar-generator.html
@@ -149,7 +149,7 @@ Profile: https://garebearproductionz.itch.io/
 - Black & Red Dice SVG & PNG 2D-3D Export Engine: A D6 dice engine with correct opposite pairs, 24 valid cube orientations, random roll, force top face, SVG/PNG export.
   Page: https://garebear99.github.io/itch-seo/items/black-red-dice-svg-png-export-engine.html
   itch.io: https://garebearproductionz.itch.io/black-red-dice-svg-png-export-engine
-  Price: $4.69 CAD
+  Price: $5.25 CAD
 
 - Blood Bound by Pixel Scythe & SVG (FREE): A free blood-bound pixel scythe in SVG and PNG — a cursed reaper weapon for dark fantasy characters and bosses.
   Page: https://garebear99.github.io/itch-seo/items/blood-bound-scythe-svg-free.html
@@ -179,12 +179,12 @@ Profile: https://garebearproductionz.itch.io/
 - Celestial Event Moons + Dynamic Generator Engine: Celestial Event Moons + Dynamic Generator Engine
   Page: https://garebear99.github.io/itch-seo/items/celestial-event-moons.html
   itch.io: https://garebearproductionz.itch.io/celestial-event-moons
-  Price: $1.67 CAD
+  Price: $1.87 CAD
 
 - Chaos Arcanum Part 1 - Blood FX & More: Chaos Magic & Blood FX/Slashes
   Page: https://garebear99.github.io/itch-seo/items/ichor-glyph.html
   itch.io: https://garebearproductionz.itch.io/ichor-glyph
-  Price: $1.17 CAD
+  Price: $1.31 CAD
 
 - Cinder Wastes - 283 Assets: 283 assets. Volcanic wasteland backdrop + 4-phase lava floor for side-view games. 34 colours, animated, commercial OK.
   Page: https://garebear99.github.io/itch-seo/items/cinder-wastes.html
@@ -209,7 +209,7 @@ Profile: https://garebearproductionz.itch.io/
 - Crimson Gothic Bundle: Four crimson gothic packs in one: 2 parallax backdrops, brick-road floors, and 24 undead with full animations.
   Page: https://garebear99.github.io/itch-seo/items/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art.html
   itch.io: https://garebearproductionz.itch.io/crimson-gothic-bundle-embergrave-cloister-brick-path-undead-horde-pixel-art
-  Price: $4.68 CAD
+  Price: $5.24 CAD
 
 - Crypto Coins 48-Pack + 6 Canadian Bonus Coins: 48 crypto coin icons plus a 6-coin Canadian bonus pack for games and creative projects.
   Page: https://garebear99.github.io/itch-seo/items/crypto-coins.html
@@ -219,7 +219,7 @@ Profile: https://garebearproductionz.itch.io/
 - Dark City - Rainy Industrial Night City Backdrop: Rainy industrial night-city backdrop: 3 fences, wet streets, rain, embers. 282 files.
   Page: https://garebear99.github.io/itch-seo/items/dark-city-rainy-industrial-night-city-backdrop.html
   itch.io: https://garebearproductionz.itch.io/dark-city-rainy-industrial-night-city-backdrop
-  Price: $5.69 CAD
+  Price: $6.37 CAD
 
 - Dark Fantasy Dungeon Builder - Free Four-Realm Tileset: Build dungeons across 4 realms: 1,056 modular tiles, 80 objects, 40 premade rooms, 12 demo maps, Tiled files, painter.
   Page: https://garebear99.github.io/itch-seo/items/dark-fantasy-dungeon-builder-free-four-realm-tileset.html
@@ -294,7 +294,7 @@ Profile: https://garebearproductionz.itch.io/
 - Evil Eye Four Pack & Live SVG Animations: Four evil eyes with live SVG animations — warding, watchful icons for menus, HUDs, ritual scenes, dark fantasy games.
   Page: https://garebear99.github.io/itch-seo/items/evil-eye-four-pack.html
   itch.io: https://garebearproductionz.itch.io/evil-eye-four-pack
-  Price: $0.67 CAD
+  Price: $0.75 CAD
 
 - Face Marker Emotes — Full Pack 34: 34 bold face & reaction markers for NPCs, dialogue and HUD — readable emote icons for RPGs and adventure games
   Page: https://garebear99.github.io/itch-seo/items/face-marker-emotes-full-pack-34.html
@@ -304,7 +304,7 @@ Profile: https://garebearproductionz.itch.io/
 - FireBall Generator & Formula/Sprite Exporter: FireBall Generator & Formula/Sprite Exporter
   Page: https://garebear99.github.io/itch-seo/items/fireball-generator-formula.html
   itch.io: https://garebearproductionz.itch.io/fireball-generator-formula
-  Price: $10.05 CAD
+  Price: $11.25 CAD
 
 - Flags & Banners Collection — Vol 1: 30 waving pixel-art flags: hanging banners, pole flags, pennants. Winter, gothic, hell, meadow and desert themes.
   Page: https://garebear99.github.io/itch-seo/items/flags-banners-collection-vol-1.html
@@ -414,7 +414,7 @@ Profile: https://garebearproductionz.itch.io/
 - HEMORRHAGE - Chaos Blood FX: 40 effects across 8 forms, 128px, 12 frames.
   Page: https://garebear99.github.io/itch-seo/items/hemorrhage-blood-fx.html
   itch.io: https://garebearproductionz.itch.io/hemorrhage-blood-fx
-  Price: $1.00 CAD
+  Price: $1.12 CAD
 
 - HollowRealms Bundle — Ember Forge + Mirewood Swamp + Sunken Library + Sunken Despair — 4 Animated Pixel Scene Packs: Three animated 480×270 parallax pixel-art scene packs with floors, fences, FX and props.
   Page: https://garebear99.github.io/itch-seo/items/ember-forge-mirewood-swamp-sunken-library.html
@@ -424,12 +424,12 @@ Profile: https://garebearproductionz.itch.io/
 - HOLO SPRITE OVERLAY EXPORT ENGINE: Add holographic foil shine to any sprite, alpha-masked, shine only lands on your art, PNG, GIF, sprite sheet, ZIP.
   Page: https://garebear99.github.io/itch-seo/items/holo-sprite-overlay-engine.html
   itch.io: https://garebearproductionz.itch.io/holo-sprite-overlay-engine
-  Price: $7.37 CAD
+  Price: $8.25 CAD
 
 - Holy Live FX SVG & PNG Icon 8-Set Pipeline Kit: 8 holy SVG and PNG icons for instant pipeline use - crisp from 16×16 HUD icons to 4K menu art, blessed, celestial UI.
   Page: https://garebear99.github.io/itch-seo/items/holy-svg-png-icon-set.html
   itch.io: https://garebearproductionz.itch.io/holy-svg-png-icon-set
-  Price: $2.68 CAD
+  Price: $3.00 CAD
 
 - Icon Markers 120-Pack: 120 icon markers — caution, dungeon, status and banners in static, glow, backlight and animated VFX versions.
   Page: https://garebear99.github.io/itch-seo/items/icon-markers-120-pack.html
@@ -444,12 +444,12 @@ Profile: https://garebearproductionz.itch.io/
 - Impact FX - Halloween Edition | Pixel Spooky VFX + SFX Pack: 10 spooky animated VFX in 4 colourways, exploding pumpkins, drifting ghosts, bat swarms, lightning, 36 SFX, 292 frames.
   Page: https://garebear99.github.io/itch-seo/items/impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack.html
   itch.io: https://garebearproductionz.itch.io/impact-fx-halloween-edition-pixel-spooky-vfx-sfx-pack
-  Price: $1.67 CAD
+  Price: $1.87 CAD
 
 - IMPACT FX - Pixel Combat VFX + SFX Pack: 13 animated combat VFX in 4 palettes - slashes, hit sparks, muzzle flashes, explosions, 33 SFX, 364 frames, atlas.
   Page: https://garebear99.github.io/itch-seo/items/impact-fx-pixel-combat-vfx-sfx-pack.html
   itch.io: https://garebearproductionz.itch.io/impact-fx-pixel-combat-vfx-sfx-pack
-  Price: $0.80 CAD
+  Price: $0.90 CAD
 
 - Impact FX Advanced - 12 Hero Pixel VFX | Meteor, Black Hole, Portal, Tornado & More: Impact FX: Advanced Hero Series
   Page: https://garebear99.github.io/itch-seo/items/impact-fx-advanced-12-hero-pixel-vfx-meteor-black-hole-portal-tornado-more.html
@@ -484,7 +484,7 @@ Profile: https://garebearproductionz.itch.io/
 - Live Pentagram Formula 2D-2.5D: 2D Projected 3D Ultra Low Weight
   Page: https://garebear99.github.io/itch-seo/items/live-pentagram-formula-2d-3d.html
   itch.io: https://garebearproductionz.itch.io/live-pentagram-formula-2d-3d
-  Price: $4.46 CAD
+  Price: $4.99 CAD
 
 - Live Smog VFX & Shadow Run Map Layers: Four dark parallax arenas wrapped in living fog — separated layers, looping smoke, yours to rebuild.
   Page: https://garebear99.github.io/itch-seo/items/shadow-run-map-layers-live-smog-fx.html
@@ -494,7 +494,7 @@ Profile: https://garebearproductionz.itch.io/
 - Live SVG Icon Starter Kit Pipeline + 4 Live Hell FX Icons: Decrepit Shadows Icon Starter Kit
   Page: https://garebear99.github.io/itch-seo/items/svg-icon-starter-kit-pipeline.html
   itch.io: https://garebearproductionz.itch.io/svg-icon-starter-kit-pipeline
-  Price: $1.00 CAD
+  Price: $1.12 CAD
 
 - Minds Eye — Free Pack: 5 Eye Temple tracks — temple atmospheres, jungle pulse, aurora drift. Free music for games, streams, production.
   Page: https://garebear99.github.io/itch-seo/items/minds-eye-free-pack.html
@@ -514,17 +514,17 @@ Profile: https://garebearproductionz.itch.io/
 - Necrommancers Sacred Geometry Audio ToolKit: A standalone dark synth generating ritual loops from oscillators, filtered noise, procedural reverb, 13 patches, WAV.
   Page: https://garebear99.github.io/itch-seo/items/necrommancers-audio-toolkit.html
   itch.io: https://garebearproductionz.itch.io/necrommancers-audio-toolkit
-  Price: $2.97 CAD
+  Price: $3.33 CAD
 
 - Neolution & Grid Engine (Controller Support): Neolution
   Page: https://garebear99.github.io/itch-seo/items/neolution-grid-engine.html
   itch.io: https://garebearproductionz.itch.io/neolution-grid-engine
-  Price: $3.35 CAD
+  Price: $3.75 CAD
 
 - NPC Theme of Sacrifice: A sacrificial effigy, reactive crow, accordion demon boss, purple zombie limbs, altar tiers 1 and 2 - dark NPC art.
   Page: https://garebear99.github.io/itch-seo/items/npc-theme-of-sacrifice.html
   itch.io: https://garebearproductionz.itch.io/npc-theme-of-sacrifice
-  Price: $1.67 CAD
+  Price: $1.87 CAD
 
 - Orc Bungalo - Mystic Meadow Arena Kit: A mystic meadow arena kit: orc king on his throne, bonus blimp fleet, pixie and orc crowds, 77 tiles, full UI kit.
   Page: https://garebear99.github.io/itch-seo/items/orc-bungalo-mystic-meadow-arena-kit.html
@@ -559,7 +559,7 @@ Profile: https://garebearproductionz.itch.io/
 - Pixel Abyssal Teleportation Device: An abyssal teleportation device - pedestal sprite in PNG and SVG - for portals, shrines, dark ritual scenes in your game
   Page: https://garebear99.github.io/itch-seo/items/pixel-abyssal-teleporter.html
   itch.io: https://garebearproductionz.itch.io/pixel-abyssal-teleporter
-  Price: $0.67 CAD
+  Price: $0.75 CAD
 
 - Pixel Blood & Bone Demon Scythe + SVG (FREE): A free blood-and-bone demon scythe in PNG and SVG - a brutal demonic weapon for bosses, enemies and dark fantasy heroes
   Page: https://garebear99.github.io/itch-seo/items/blood-bone-scythe.html
@@ -599,7 +599,7 @@ Profile: https://garebearproductionz.itch.io/
 - Professional Occult Covenant Icon Kit & FX Formula: Includes Live SVG Execution Pipelines
   Page: https://garebear99.github.io/itch-seo/items/professional-occult-covenant-icon-kit.html
   itch.io: https://garebearproductionz.itch.io/professional-occult-covenant-icon-kit
-  Price: $4.46 CAD
+  Price: $4.99 CAD
 
 - Pyre Fire Pack Generator Tools - +80 fire sprites: Pyre fire tools: build your own fires, bonus ember bowl sets lit and unlit, sample random generator, dark fantasy scenes
   Page: https://garebear99.github.io/itch-seo/items/pyre-fire-pack-generator-tools.html
@@ -619,7 +619,7 @@ Profile: https://garebearproductionz.itch.io/
 - Rift Edge - Laser Sword & Glow Slash Pack: Ten beam swords, twenty-four cuts with burning vanta rims - each sword as still, strip, 12-frame ignition, generator.
   Page: https://garebear99.github.io/itch-seo/items/rift-edge-laser-sword-glow-slash-pack.html
   itch.io: https://garebearproductionz.itch.io/rift-edge-laser-sword-glow-slash-pack
-  Price: $0.80 CAD
+  Price: $0.90 CAD
 
 - Rift Forever: A seeded generative-music engine — endless dark electronic riffs, yours to keep. Rhythm Play in browser
   Page: https://garebear99.github.io/itch-seo/items/rift-forever.html
@@ -649,12 +649,12 @@ Profile: https://garebearproductionz.itch.io/
 - Shadow Fighters — Dragon Knight, Iron Sentinel, Xeno Grunt (+ Raptor): Dragon Knight, Iron Sentinel, Xeno Grunt, raptor companion - 65 animations, 290 frames, effects kept lit, bodies dark.
   Page: https://garebear99.github.io/itch-seo/items/shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor.html
   itch.io: https://garebearproductionz.itch.io/shadow-fighters-dragon-knight-iron-sentinel-xeno-grunt-raptor
-  Price: $2.51 CAD
+  Price: $3.07 CAD
 
 - Shadow Pixel Character Pack - copies any sprite: Copies any sprite into a shadow. 46 strips, 322 PNGs, and the two scripts that do it.
   Page: https://garebear99.github.io/itch-seo/items/shadow-pixel-character-pack-copies-any-sprite.html
   itch.io: https://garebearproductionz.itch.io/shadow-pixel-character-pack-copies-any-sprite
-  Price: $8.71 CAD
+  Price: $9.75 CAD
 
 - Shadow Trooper Silhouette (FREE): A silhouette Shadow Trooper: 6 animations, 41 frames, blacked to silhouette, core, beam, bolts kept lit. Drop-in enemy.
   Page: https://garebear99.github.io/itch-seo/items/shadow-trooper-silhouette-free.html
@@ -709,7 +709,7 @@ Profile: https://garebearproductionz.itch.io/
 - Spectral Icon SVG Pipeline Kit: 8 spectral SVG and PNG icons for instant pipeline use - crisp from 16×16 HUD icons to 4K menu art, ghost, realm UI.
   Page: https://garebear99.github.io/itch-seo/items/spectral-icon-svg-pipeline-kit.html
   itch.io: https://garebearproductionz.itch.io/spectral-icon-svg-pipeline-kit
-  Price: $2.23 CAD
+  Price: $2.49 CAD
 
 - Sphinx Pyramid Activation Layered Live Animated Map Backdrop: Sphinx Pyramid Activation Layered Live Animated Map Backdrop
   Page: https://garebear99.github.io/itch-seo/items/sphinx-activation-layered-live-map.html
@@ -744,7 +744,7 @@ Profile: https://garebearproductionz.itch.io/
 - Summoner's Delight: A dark ritual art kit for cult sims, tycoons, spooky roguelikes - character sheets, progression loops, ritual geometry.
   Page: https://garebear99.github.io/itch-seo/items/summoners-delights.html
   itch.io: https://garebearproductionz.itch.io/summoners-delights
-  Price: $0.67 CAD
+  Price: $0.75 CAD
 
 - SVG Hell Fiery Icon Pipelines + Basic Live FX: SVG Live FX Hell Icons & Pipelines HTML ready
   Page: https://garebear99.github.io/itch-seo/items/infernal-hell-icons-free-basic-fx.html
@@ -799,7 +799,7 @@ Profile: https://garebearproductionz.itch.io/
 - Thor Mjölnir 4 Set + SVG Physics Velocity Engine + Bonus Quake Hammer Set: Pixel Thor Mjölnir Norse Mythology Physics Engine
   Page: https://garebear99.github.io/itch-seo/items/thor-mjolnir-svg-physics-engine.html
   itch.io: https://garebearproductionz.itch.io/thor-mjolnir-svg-physics-engine
-  Price: $1.34 CAD
+  Price: $1.50 CAD
 
 - TideWreck Harbor + Blossom Shrine: Two side-view beat-'em-up pixel maps - a shipwreck harbour at dusk and a shrine garden in cherry-blossom season.
   Page: https://garebear99.github.io/itch-seo/items/tidewreck-harbor-blossom-shrine.html
@@ -809,7 +809,7 @@ Profile: https://garebearproductionz.itch.io/
 - Transparent D20 Dice Color 3D OBJ Pack: A 3D transparent D20 with glowing numbers, glass shading, hue-shifted colours, spin, roll, recolour, OBJ, PNG export.
   Page: https://garebear99.github.io/itch-seo/items/d20-dice-color-3d-obj-pack.html
   itch.io: https://garebearproductionz.itch.io/d20-dice-color-3d-obj-pack
-  Price: $8.71 CAD
+  Price: $9.75 CAD
 
 - VFX Test Rooms & Elemental Frequency Arena Engines (FREE 2D-3D): Free 2D/3D VFX test rooms, elemental frequency arena engines - VFX lab, Frequency Arena, QuakeHammer physics to play in.
   Page: https://garebear99.github.io/itch-seo/items/vfx-test-room-elemental-frequency-arena-engine.html
@@ -824,7 +824,7 @@ Profile: https://garebearproductionz.itch.io/
 - Violin Synth Sample Kit: 204 violin one-shots from a physical-model violin — 6 presets, G3 to E6, 48kHz stereo. Cinematic, dark, ready to play.
   Page: https://garebear99.github.io/itch-seo/items/violin-synth-sample-kit.html
   itch.io: https://garebearproductionz.itch.io/violin-synth-sample-kit
-  Price: $1.67 CAD
+  Price: $2.50 CAD
 
 - Void Relic Gate: White-and-gold temple gate, swinging leaves, 16 toggleable nodes, sigil rings. .blend/.glb/.fbx/.obj
   Page: https://garebear99.github.io/itch-seo/items/void-relic-gate.html
@@ -844,12 +844,12 @@ Profile: https://garebearproductionz.itch.io/
 - Yurei - Echo Shadow Character Pack: Named for the Japanese vengeful shadow spirit: Yurei - 16 animations, 146 frames, and a poison arc
   Page: https://garebear99.github.io/itch-seo/items/yurei-echo-shadow-character-pack.html
   itch.io: https://garebearproductionz.itch.io/yurei-echo-shadow-character-pack
-  Price: $3.35 CAD
+  Price: $4.10 CAD
 
 - Yurei Shadow Fighters - Three Silhouette Characters: Yurei Shadow Fighters Character Pack - 38 animations, 119 frames
   Page: https://garebear99.github.io/itch-seo/items/yurei-shadow-fighters-three-silhouette-characters.html
   itch.io: https://garebearproductionz.itch.io/yurei-shadow-fighters-three-silhouette-characters
-  Price: $2.34 CAD
+  Price: $2.87 CAD
 
 - ∞SNIP3 — Infinity Snipe: Neon pie-slice arena combat. Bank ricochet lasers, clear enemy tanks, survive the Royale — and don't shoot yourself. Shooter Play in browser
   Page: https://garebear99.github.io/itch-seo/items/infinity-snipe.html
